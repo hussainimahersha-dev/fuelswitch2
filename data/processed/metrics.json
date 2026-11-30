@@ -1,0 +1,78 @@
+{
+  "facts": {
+    "businesses": 1122,
+    "use_generator": 0.6059134129015328,
+    "owners_cost_unaffordable": 0.7184590500480456,
+    "ever_borrowed_equipment": 0.050185547404743625,
+    "say_cannot_get_loan": 0.26577751195107585
+  },
+  "owners": 616,
+  "pre_qualified": 312,
+  "pre_qualified_weighted": 0.48599876006641946,
+  "kits": {
+    "Micro": 289,
+    "Small": 17,
+    "Medium": 5,
+    "Large": 1
+  },
+  "pass_machinery": 0.09983686679959573,
+  "pass_other": 0.521369166867828,
+  "litres_machinery": 161.76171106581086,
+  "litres_other": 78.41133659617022,
+  "pass_low_kit_price": 0.5659828466922524,
+  "pass_high_kit_price": 0.3971231471028809,
+  "pass_dear_small_kit": 0.0827234319481918,
+  "survey_price_mean": 164.94201298701302,
+  "screen": {
+    "auc": 0.7175586201079622,
+    "top_third_pass_rate": 0.7219512195121951,
+    "all_pass_rate": 0.5064935064935064,
+    "n": 616
+  },
+  "fairness": {
+    "score_only": {
+      "list_size": 205,
+      "list_pass_rate": 0.7219512195121951,
+      "Men": {
+        "businesses": 426,
+        "pass_rate": 0.5404830229018049,
+        "visited": 0.37089201877934275,
+        "passers_reached": 0.5112107623318386
+      },
+      "Women": {
+        "businesses": 190,
+        "pass_rate": 0.397288774088404,
+        "visited": 0.24736842105263157,
+        "passers_reached": 0.38202247191011235
+      }
+    },
+    "balanced": {
+      "list_size": 205,
+      "list_pass_rate": 0.697560975609756,
+      "Men": {
+        "businesses": 426,
+        "pass_rate": 0.5404830229018049,
+        "visited": 0.3333333333333333,
+        "passers_reached": 0.45739910313901344
+      },
+      "Women": {
+        "businesses": 190,
+        "pass_rate": 0.397288774088404,
+        "visited": 0.33157894736842103,
+        "passers_reached": 0.4606741573033708
+      }
+    }
+  },
+  "impact": {
+    "expected_litres": 190879.03479923613,
+    "delivered_litres": 157204.53154060477,
+    "expected_tco2": 440.9305703862355,
+    "delivered_tco2": 363.14246785879703,
+    "expected_naira": 247188350.0650108,
+    "delivered_naira": 203579868.34508318,
+    "total_lending": 260564000.0,
+    "average_loan": 835141.0256410256,
+    "average_months": 26
+  },
+  "break_even_monitoring_8pct": 2313.3978002066265
+}

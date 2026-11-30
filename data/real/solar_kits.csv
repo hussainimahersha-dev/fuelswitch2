@@ -1,0 +1,5 @@
+kit,kva,battery_kwh,panel_kwp,price_ngn,price_basis,source
+Micro,1.5,1.7,1.2,845000,"Midpoint of a published planning estimate (N718,148 to N971,612)",https://solarinverter.ng/complete-solar-system-prices-in-nigeria-november-2026-1-5kva-to-20kva/
+Small,3.5,5.0,2.2,2950000,"Published installed package (4 x 550 W)",https://solarinverter.ng/complete-solar-system-prices-in-nigeria-november-2026-1-5kva-to-20kva/
+Medium,5.0,10.0,4.4,4950000,"Published installed package (8 x 550 W)",https://solarinverter.ng/complete-solar-system-prices-in-nigeria-november-2026-1-5kva-to-20kva/
+Large,10.0,15.0,7.44,6600000,"Published installed package (12 x 620 W)",https://solarinverter.ng/complete-solar-system-prices-in-nigeria-november-2026-1-5kva-to-20kva/
